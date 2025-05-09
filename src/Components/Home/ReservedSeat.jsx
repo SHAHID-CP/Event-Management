@@ -1,9 +1,12 @@
 import React from 'react';
+import { toast } from 'react-toastify';
 
 const ReservedSeat = ({thumbnail}) => {
     const hundleSuc= e =>{
         e.preventDefault();
-        alert('Book successfull');
+        
+        toast("Book successfull!") ;
+       
     }
     return (
     <div className="  not-sm:max-w-96 not-sm:mx-auto shadow-sm mb-6 sm:mb-16 sm:flex "  >

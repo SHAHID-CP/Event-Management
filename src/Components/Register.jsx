@@ -7,6 +7,7 @@ import { updateProfile } from "firebase/auth";
 
 import { FaEye } from "react-icons/fa";
 import { FaEyeSlash } from "react-icons/fa";
+import { toast } from 'react-toastify';
 
 const Register = () => {
 
@@ -23,15 +24,17 @@ const Register = () => {
         const url = e.target.photourl.value;
 
         if(password.length < 6){
-            alert('password must 6 char')
+            toast("Password must 6 charecter!") ;
             return;
         }
         if(!/[a-z]/.test(password)){
-            alert('password must include one lowercase charecter')
+            
+            toast("password must include one lowercase charecter!") ;
             return;
         }
         if(!/[A-Z]/.test(password)){
-            alert('password must include one lowercase charecter')
+            
+            toast("password must include one lowercase charecter!") ;
             return;
         }
 
@@ -42,14 +45,12 @@ const Register = () => {
 
         userCreate(email,password)
         .then( () =>{
-            alert("crate successfuul");
+            toast("Login Successfully!") ;
             updateProfile(auth.currentUser ,obj)
             .then( () =>{
-
+                toast("user update Successfully!") ;
             })
-            .catch( error =>{
-                
-            })
+            
             navigate('/login')
         })
     }
@@ -58,13 +59,11 @@ const Register = () => {
         googleLogin()
         .then( ()=>{
             
-            alert("google create");
+            toast("Google create Successfully!") ;
             navigate('/login')
 
         })
-        .catch(error =>{
-            
-        })
+        
     }
 
 

@@ -1,5 +1,6 @@
 import React, { use } from 'react';
 import { AuthContext } from '../Contexts/AuthContext';
+import { toast } from 'react-toastify';
 
 const Profile = () => {
     const {user,updateProfil} =use(AuthContext);
@@ -27,7 +28,8 @@ const Profile = () => {
 
         updateProfil(obj)
         .then( ()=>{
-            alert('profile update successfully')
+            
+            toast("profile update successfully!") ;
         })
     }
 

@@ -1,6 +1,7 @@
-import React, { use, useState } from 'react';
+import React, { use } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Contexts/AuthContext';
+import { toast } from 'react-toastify';
 
 
 
@@ -12,7 +13,7 @@ const Login = () => {
 
         
 
-        const [storeemail,setEmail] =useState(null);
+        
         
 
 
@@ -23,8 +24,8 @@ const Login = () => {
         const password = e.target.password.value;
 
         loginUser(email,password)
-        .then( res=>{
-            alert('login successfull') ;
+        .then( ()=>{
+            toast("Login Successfully!") ;
             navigate(location?.state || '/')
             navigate(location?.state && {pat})
         })
@@ -34,7 +35,7 @@ const Login = () => {
         googleLogin()
         .then( ()=>{
             
-            alert("google login");
+            toast("Login Successfully!") ;
             navigate(location?.state || '/')
             navigate(location?.state && {pat})
             
