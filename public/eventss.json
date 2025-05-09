@@ -1,0 +1,63 @@
+[
+    {
+      "id": "event_001",
+      "name": "Tech Innovators Conference 2025",
+      "thumbnail": "https://i.ibb.co.com/TqbGYtNg/teach.jpg",
+      "category": "Technology",
+      "date": "2025-05-15",
+      "location": "Dhaka Convention Center, Dhaka",
+      "entry_fee": 500,
+      "description": "An exclusive gathering of tech leaders and innovators from around the world to showcase the latest in AI, robotics, and software development."
+    },
+    {
+      "id": "event_002",
+      "name": "Bangladesh Art Expo",
+      "thumbnail": "https://i.ibb.co.com/jvRC2BH7/art.jpg",
+      "category": "Art",
+      "date": "2025-06-05",
+      "location": "National Art Gallery, Dhaka",
+      "entry_fee": 200,
+      "description": "Experience the vibrant and diverse artworks from contemporary Bangladeshi artists."
+    },
+    {
+      "id": "event_003",
+      "name": "Startup Bootcamp 2025",
+      "thumbnail": "https://i.ibb.co.com/rGhLRLgP/stratup.jpg",
+      "category": "Business",
+      "date": "2025-06-20",
+      "location": "Innovation Hub, Chattogram",
+      "entry_fee": 300,
+      "description": "A hands-on bootcamp for aspiring entrepreneurs to learn pitching, funding, and growth strategies."
+    },
+    {
+      "id": "event_004",
+      "name": "Dhaka Marathon",
+      "thumbnail": "https://i.ibb.co.com/HLtDC1my/marathon.jpg",
+      "category": "Sports",
+      "date": "2025-07-10",
+      "location": "Hatirjheel, Dhaka",
+      "entry_fee": 100,
+      "description": "Join thousands in a spirited run through the heart of the city for health and community."
+    },
+    {
+      "id": "event_005",
+      "name": "Photography Workshop: Capture the Moment",
+      "thumbnail": "https://i.ibb.co.com/QFJsnZT6/photography.jpg",
+      "category": "Workshop",
+      "date": "2025-05-25",
+      "location": "Cultural Center, Sylhet",
+      "entry_fee": 250,
+      "description": "Learn professional photography techniques with award-winning photographers."
+    },
+    {
+      "id": "event_006",
+      "name": "Classical Music Night",
+      "thumbnail": "https://i.ibb.co.com/mCjQRJwQ/consert.jpg",
+      "category": "Music",
+      "date": "2025-08-01",
+      "location": "Shilpakala Academy, Dhaka",
+      "entry_fee": 400,
+      "description": "An enchanting night of classical music performed by renowned local and international musicians."
+    }
+  ]
+  
