@@ -8,7 +8,7 @@ import { FaYoutube } from "react-icons/fa";
 
 const Icon = () => {
     return (
-        <div className='flex justify-center'>
+        <div className='flex justify-center pt-8'>
             <div className='flex gap-4'>
             <Link to='https://www.facebook.com/' target='_blank'><FaFacebookF className='bg-blue-600 rounded-full p-1' color='white' size={28} /></Link>
             <Link to='https://x.com/' target='_blank'><FaXTwitter className='p-1'  size={28} color='black' /></Link>
