@@ -7,6 +7,7 @@ import LoadingEle from '../Loading/LoadingEle';
 const Navbar = () => {
     const {user,logoutUser,loading} =use(AuthContext)
     const navi= useNavigate();
+    const userPhoto=user?.photoURL;
     if(loading){
         <LoadingEle></LoadingEle>
         return ;
@@ -101,7 +102,11 @@ const Navbar = () => {
         <div className={`not-lg:navbar-end ${user ? 'flex' : 'hidden'}`}>
             <div className={`avatar online sm:ml-2 ${user ? 'flex' : 'hidden'} `}>
                 <div className={`w-10 rounded-full border-2 border-[#ff5835] ${user ? 'block' : 'hidden'} `}>
-                    <img src="https://i.ibb.co.com/SwjHYQgy/law10.jpg" />
+                    
+                    {
+                        userPhoto && <img src={userPhoto} alt='No photo' />
+                    }
+                    
 
                 </div>
            </div>
@@ -113,3 +118,5 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
+// https://i.ibb.co.com/SwjHYQgy/law10.jpg
