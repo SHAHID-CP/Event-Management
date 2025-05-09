@@ -8,6 +8,8 @@ const Navbar = () => {
     const {user,logoutUser,loading} =use(AuthContext)
     const navi= useNavigate();
     const userPhoto=user?.photoURL;
+    const userNamed=user?.displayName;
+    
     if(loading){
         <LoadingEle></LoadingEle>
         return ;
@@ -99,9 +101,9 @@ const Navbar = () => {
         <div className="navbar-end hidden lg:flex">
             <button onClick={user ? hundle : navihundle} className="btn bg-gray-300 rounded-full border-none text-[#ff5835] text-xl font-bold">{user? 'Logoout' : 'Login'}</button>
         </div>
-        <div className={`not-lg:navbar-end ${user ? 'flex' : 'hidden'}`}>
+        <div className={`not-lg:navbar-end ${user ? 'flex' : 'hidden'}  hover:tooltip tooltip-bottom`} data-tip={userNamed}>
             <div className={`avatar online sm:ml-2 ${user ? 'flex' : 'hidden'} `}>
-                <div className={`w-10 rounded-full border-2 border-[#ff5835] ${user ? 'block' : 'hidden'} `}>
+                <div className={`w-10 rounded-full border-2 border-[#ff5835] ${user ? 'block' : 'hidden'}  `} >
                     
                     {
                         userPhoto && <img src={userPhoto} alt='No photo' />
