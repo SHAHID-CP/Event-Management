@@ -1,4 +1,4 @@
-import React, { use, useState } from 'react';
+import React, { use } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router';
 import { AuthContext } from '../Contexts/AuthContext';
 import { toast } from 'react-toastify';
@@ -11,7 +11,7 @@ const Login = () => {
         const location= useLocation();
         const pat=location.state;
 
-        const [eme,seteme]=useState('');
+        
 
         
         
